@@ -1,13 +1,13 @@
 module github.com/sherlock-project/enola
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/charmbracelet/bubbles v0.14.0
 	github.com/charmbracelet/bubbletea v0.22.1
 	github.com/charmbracelet/lipgloss v0.5.0
 	github.com/spf13/cobra v1.6.1
-	golang.org/x/sync v0.1.0
+	golang.org/x/sync v0.21.0
 )
 
 require (
@@ -28,5 +28,5 @@ require (
 	github.com/spf13/pflag v1.0.5 // indirect
 	golang.org/x/sys v0.0.0-20220811171246-fbc7d0a398ab // indirect
 	golang.org/x/term v0.0.0-20210927222741-03fcf44c2211 // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
